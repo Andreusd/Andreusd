@@ -2,9 +2,7 @@
 
 **Senior Fullstack Software Engineer & Tech Lead** — Rio de Janeiro, Brazil (`UTC-3`) · **French (EU) Citizen**
 
-I have 5 years of experience in IT Finance at **BTG Pactual**, where I lead a 4-developer FX Backoffice squad responsible for end-to-end Foreign Exchange booking, settlement, Central Bank of Brazil (Bacen) regulatory reporting, and SWIFT messaging.
-
-My core work focuses on **.NET (C#)**, **React.js (TypeScript)**, and **event-driven serverless architectures on AWS**—designing high-reliability financial pipelines, decommissioning legacy third-party systems, and cutting cloud infrastructure and settlement latency costs.
+I have 5 years of experience in IT Finance. My core work focuses on **.NET (C#)**, **React.js (TypeScript)**, and **event-driven serverless architectures on AWS**—designing high-reliability financial pipelines, decommissioning legacy third-party systems, and cutting cloud infrastructure and settlement latency costs.
 
 ---
 
