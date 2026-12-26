@@ -16,6 +16,8 @@ My core work focuses on **.NET (C#)**, **React.js (TypeScript)**, and **event-dr
 - **Architecture & Practices:** Event-Driven & Serverless Architecture, CQRS, Distributed Systems, CI/CD (Azure DevOps), Observability (Datadog, CloudWatch)
 - **AI-Assisted Engineering:** Cursor, OpenCode, Antigravity, GitHub Copilot
 
+Outside of work, I enjoy building lightweight self-hosted tools, Linux/Windows utilities, and browser extensions — you can explore them in the pinned repositories below.
+
 ---
 
 ### Connect
