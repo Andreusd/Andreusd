@@ -20,5 +20,5 @@ Outside of work, I enjoy building lightweight self-hosted tools, Linux/Windows u
 
 ### Connect
 
-- **LinkedIn:** [linkedin.com/in/andré-uziel-de-souza-dantas-6909029b](https://www.linkedin.com/in/andré-uziel-de-souza-dantas-6909029b)
+- **LinkedIn:** [linkedin.com/in/andreusd](https://www.linkedin.com/in/andreusd/)
 - **Email:** [andreuzielsd@gmail.com](mailto:andreuzielsd@gmail.com)
