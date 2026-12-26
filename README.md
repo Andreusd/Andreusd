@@ -18,21 +18,6 @@ My core work focuses on **.NET (C#)**, **React.js (TypeScript)**, and **event-dr
 
 ---
 
-### Selected Public Projects
-
-Outside of work, I enjoy building lightweight self-hosted tools, Linux/Windows utilities, and browser extensions:
-
-| Project | Description |
-| :--- | :--- |
-| **[copy-rich-link](https://github.com/Andreusd/copy-rich-link)** | Published [Firefox Add-on](https://addons.mozilla.org/pt-BR/firefox/addon/copy-rich-link/) for one-click dual-format clipboard copying (Rich HTML + Markdown) from the URL bar. |
-| **[uzi-claw](https://github.com/Andreusd/uzi-claw)** | Cross-platform (Linux & Windows) Rust AI agent daemon bridging Telegram, an HTTPS/PIN PWA, and an HMAC-SHA256 LAN mesh across multiple CLI harnesses. |
-| **[uzi-library](https://github.com/Andreusd/uzi-library)** | Self-hosted EPUB & PDF technical library server in Rust (Axum, SQLite WAL, PDFium) with React PWA, Tauri desktop, and Android clients. |
-| **[uzi-monitor](https://github.com/Andreusd/uzi-monitor)** | Ultra-lightweight 24/7 Linux system telemetry, Intel RAPL power monitoring, and mobile-first HTTPS remote control PWA in Rust. |
-| **[uzi-mouse](https://github.com/Andreusd/uzi-mouse)** | Cross-platform (Wayland & Windows) keyboard-driven mouse grid and encrypted LAN phone trackpad/remote in Rust. |
-| **[uzi-drive](https://github.com/Andreusd/uzi-drive)** | Programmatic USB HDD power control, BitLocker auto-unlock, native Linux tray, and HTTPS file manager PWA in Rust. |
-
----
-
 ### Connect
 
 - **LinkedIn:** [linkedin.com/in/andré-uziel-de-souza-dantas-6909029b](https://www.linkedin.com/in/andré-uziel-de-souza-dantas-6909029b)
